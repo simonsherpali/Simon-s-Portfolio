@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simon — BSc. CSIT Student Portfolio</title>
+    <meta
+      name="description"
+      content="Simon — first-year BSc. CSIT student from Dang, Nepal. Coursework, projects and a public learning log."
+    />
+    <meta name="theme-color" content="#F6F3EC" />
+
+    <!-- Link preview (WhatsApp, LinkedIn, Facebook, X) -->
+    <!-- After hosting, replace YOUR-SITE.com below with your real site address -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simon — BSc. CSIT Student Portfolio" />
+    <meta
+      property="og:description"
+      content="First-year BSc. CSIT student from Dang, Nepal. Coursework, projects and a public learning log."
+    />
+    <meta property="og:image" content="https://YOUR-SITE.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://YOUR-SITE.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Apply saved theme before first paint (prevents a flash) -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("portfolio-theme");
+          document.documentElement.setAttribute("data-theme", t === "dark" || t === "sage" || t === "burgundy" ? t : "light");
+        } catch (e) {}
+        document.documentElement.classList.add("js");
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
